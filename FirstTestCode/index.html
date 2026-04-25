@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>卡通飞机大战</title>
+    <meta name="description" content="竖屏卡通风飞机大战，点击链接就能开玩。" />
+    <meta property="og:title" content="卡通飞机大战" />
+    <meta property="og:description" content="快来挑战 Boss，拾取双发与护盾道具！" />
+    <meta property="og:image" content="./share-cover.svg" />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="game-wrap">
+      <canvas id="gameCanvas" width="420" height="720"></canvas>
+      <section class="hud">
+        <div id="scoreLabel">分数: 0</div>
+        <div id="hpLabel">生命: 3</div>
+        <div id="powerLabel">状态: 普通</div>
+      </section>
+      <section id="bossBar" class="boss-bar hidden">
+        <span>Boss</span>
+        <div class="boss-bar-track">
+          <div id="bossBarFill" class="boss-bar-fill"></div>
+        </div>
+      </section>
+      <section id="startPanel" class="panel">
+        <h1>卡通飞机大战</h1>
+        <p>按住屏幕拖动飞机，自动发射子弹。</p>
+        <label class="switch-row">
+          <input id="soundToggle" type="checkbox" checked />
+          <span>开启音效</span>
+        </label>
+        <button id="startBtn">开始游戏</button>
+      </section>
+      <section id="gameOverPanel" class="panel hidden">
+        <h2>游戏结束</h2>
+        <p id="finalScore">本局分数: 0</p>
+        <button id="restartBtn">再来一局</button>
+      </section>
+    </main>
+    <script src="./game.js"></script>
+    <script src="./wechat-share.js"></script>
+  </body>
+</html>
